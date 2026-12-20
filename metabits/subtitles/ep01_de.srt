@@ -15,29 +15,29 @@ Sondy misst den Topf.
 Solange das Wasser kocht, bleibt er bei 100 °C, nicht heißer.
 
 5
-00:00:16,833 --> 00:00:21,145
+00:00:16,792 --> 00:00:21,104
 Der Reis saugt Wasser auf, der Rest verdampft.
 
 6
-00:00:21,145 --> 00:00:26,113
+00:00:21,104 --> 00:00:26,072
 Ist das Wasser weg, wird der Boden heißer als 100 °C.
 
 7
-00:00:27,500 --> 00:00:31,148
+00:00:27,042 --> 00:00:30,690
 Unter dem Topf sitzt ein Ferritmagnet.
 
 8
-00:00:31,148 --> 00:00:35,660
+00:00:30,690 --> 00:00:35,202
 Bei etwa 103 °C verliert er seinen Magnetismus.
 
 9
-00:00:36,625 --> 00:00:44,305
+00:00:36,167 --> 00:00:43,847
 Der Magnet lässt los, eine Feder drückt den Hebel, und der Schalter springt von Kochen auf Warm.
 
 10
-00:00:45,250 --> 00:00:46,854
+00:00:44,792 --> 00:00:46,396
 Kein Timer nötig.
 
 11
-00:00:46,854 --> 00:00:48,930
+00:00:46,396 --> 00:00:48,472
 Nur Wasser und Physik!
