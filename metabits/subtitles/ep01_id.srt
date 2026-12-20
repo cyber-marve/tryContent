@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:04,152
+Bagaimana rice cooker tahu nasinya sudah matang?
+
+2
+00:00:04,152 --> 00:00:06,428
+Banny mengintip lebih dekat.
+
+3
+00:00:07,917 --> 00:00:10,322
+Sondy mengukur suhu panci.
+
+4
+00:00:10,322 --> 00:00:15,872
+Selama air mendidih, suhunya tertahan di 100°C, tidak lebih.
+
+5
+00:00:16,833 --> 00:00:20,493
+Beras menyerap air, dan sisanya menguap.
+
+6
+00:00:20,493 --> 00:00:25,159
+Saat air habis, dasar panci memanas melewati 100°C.
+
+7
+00:00:27,500 --> 00:00:30,482
+Di bawah panci ada magnet ferit.
+
+8
+00:00:30,482 --> 00:00:35,233
+Sekitar 103°C, magnet ini kehilangan daya tariknya.
+
+9
+00:00:36,625 --> 00:00:42,403
+Magnet terlepas, pegas mendorong tuas, dan saklar pindah dari Masak ke Hangat.
+
+10
+00:00:45,250 --> 00:00:46,338
+Tanpa timer.
+
+11
+00:00:46,338 --> 00:00:48,243
+Cukup air dan fisika!

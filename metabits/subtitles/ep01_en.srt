@@ -1,0 +1,43 @@
+1
+00:00:00,250 --> 00:00:04,461
+How does a rice cooker know when the rice is done?
+
+2
+00:00:04,461 --> 00:00:06,650
+Banny takes a closer look.
+
+3
+00:00:07,917 --> 00:00:10,186
+Sondy measures the pot.
+
+4
+00:00:10,186 --> 00:00:15,317
+While the water boils, it stays at 100°C, no hotter.
+
+5
+00:00:16,833 --> 00:00:22,103
+The rice soaks up the water, and the rest turns to steam.
+
+6
+00:00:22,103 --> 00:00:26,541
+With no water left, the bottom heats past 100°C.
+
+7
+00:00:27,500 --> 00:00:31,052
+Under the pot sits a ferrite magnet.
+
+8
+00:00:31,052 --> 00:00:34,900
+At about 103°C, it loses its magnetism.
+
+9
+00:00:36,625 --> 00:00:43,240
+The magnet lets go, a spring pushes the lever, and the switch flips from Cook to Warm.
+
+10
+00:00:45,250 --> 00:00:46,708
+No timer needed.
+
+11
+00:00:46,708 --> 00:00:48,804
+Just water and physics!

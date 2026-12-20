@@ -1,0 +1,9 @@
+out/
+*.mp4
+audio/*/.clean_*.wav
+audio/*/vo_full.wav
+parts/*.stl
+.env
+__pycache__/
+*.blend1
+dist/
