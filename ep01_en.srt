@@ -1,0 +1,29 @@
+1
+00:00:00,000 --> 00:00:03,000
+Smart sensor in a rice cooker?
+Congrats—you got tricked by a magnet.
+
+2
+00:00:03,000 --> 00:00:07,000
+Water locks the base right around
+one hundred degrees Celsius.
+
+3
+00:00:07,000 --> 00:00:11,000
+Once water's gone, heat spikes past
+100°C—right where Tinkie is peeking.
+
+4
+00:00:11,000 --> 00:00:15,000
+Here's the ferrite magnet. Funny thing:
+it loses its grip when hot.
+
+5
+00:00:15,000 --> 00:00:19,000
+Past the Curie point, the spring pops
+the lever from Cook to Warm.
+
+6
+00:00:19,000 --> 00:00:22,000
+Just spring-and-magnet drama.
+What should Metabits crack open next?

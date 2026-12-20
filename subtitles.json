@@ -1,0 +1,11 @@
+{
+  "episode": "METABITS_EP01",
+  "fps": 24,
+  "total_frames": 528,
+  "languages": {
+    "en": "subtitles/ep01_en.srt",
+    "id": "subtitles/ep01_id.srt",
+    "ar": "subtitles/ep01_ar.srt",
+    "de": "subtitles/ep01_de.srt"
+  }
+}
